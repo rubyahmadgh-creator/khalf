@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>المجال الإدراكي - خلف</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- شاشة البداية -->
+<div id="startScreen" class="screen active">
+    <h1>🎯  المجال إدراك المفاهيم - خلف 🎯</h1>
+    <button id="startBtn" onclick="startGame()">ابدأ</button>
+</div>
+
+<!-- شاشة اللعب -->
+<div id="gameScreen" class="screen">
+    <div class="container">
+        <img id="mainImage" class="main-image">
+        <video id="fariedVideo" class="faried" autoplay muted></video>
+    </div>
+    <audio id="voiceAudio"></audio>
+</div>
+
+<!-- شاشة النهاية -->
+<div id="endScreen" class="screen">
+    <video id="rewardVideo" autoplay></video>
+    <audio id="rewardAudio"></audio>
+    <h1>👏 أحسنت!</h1>
+    <button onclick="exitGame()">خروج</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
